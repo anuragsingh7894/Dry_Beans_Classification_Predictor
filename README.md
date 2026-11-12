@@ -1,0 +1,2 @@
+# Dry_Beans_Classification_Predictor
+Dry_Beans_Classification_Predictor by machine learning SVM

@@ -4,7 +4,8 @@ I built **BeanIQ** as a small machine learning app for predicting the variety of
 
 ## App preview
 
-![BeanIQ home screen](screenshots/codex-clipboard-6be87539-7178-4016-a396-10c0c6565d50.png)
+<img width="1351" height="835" alt="Screenshot 2026-12-22 202925" src="https://github.com/user-attachments/assets/44b98eb5-29cc-43ca-bafa-5fe83f30c327" />
+
 
 ## What the app does
 
